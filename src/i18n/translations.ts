@@ -84,6 +84,11 @@ export const translations = {
           description: "Modern, web-based Minesweeper game built using React and TypeScript with engaging visuals and smooth interactions.",
           tags: ["Web", "React + TypeScript", "Node.js"],
         },
+        ecommerce: {
+        	title: "Ecommerce Platform",
+        	description: "Online store built with C#: functional ASP.NET Core backend (almost completed), with an an unfinished Blazor frontend.",
+        	tags: ["Web", "ASP.NET Core", "C#"],
+        },
       },
     },
     footer: {
