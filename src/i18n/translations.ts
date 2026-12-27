@@ -187,6 +187,11 @@ export const translations = {
           description: "Modern, webes Aknakereső játék React és TypeScript alapokon, látványos megjelenéssel és gördülékeny játékmenettel.",
           tags: ["Web", "React + TypeScript", "Node.js"],
         },
+        ecommerce: {
+          title: "Ecommerce Platform",
+          description: "Egy webshop C#-al: egy majdnem kész ASP.NET Core backendel, és egy befejezetlen Blazor frotendel.",
+          tags: ["Web", "ASP.NET Core", "C#"],
+        },
       },
     },
     footer: {
