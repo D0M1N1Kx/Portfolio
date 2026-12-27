@@ -111,7 +111,7 @@ export function Body() {
     {
       title: t.projects.items.anonymChat.title,
       description: t.projects.items.anonymChat.description,
-      img_path: "/images/anonymchat-showcase.png",
+      img_path: "/images/anonymchat-showcase.jpg",
       source: "https://github.com/D0M1N1Kx/AnonymChat",
       items: t.projects.items.anonymChat.tags,
     },
